@@ -1,0 +1,33 @@
+{
+  "cleanUrls": true,
+  "rewrites": [
+    {
+      "source": "/",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/concepto",
+      "destination": "/concepto.html"
+    },
+    {
+      "source": "/compite",
+      "destination": "/compite.html"
+    },
+    {
+      "source": "/vota",
+      "destination": "/vota.html"
+    },
+    {
+      "source": "/calendario",
+      "destination": "/calendario.html"
+    },
+    {
+      "source": "/entradas",
+      "destination": "/entradas.html"
+    },
+    {
+      "source": "/club",
+      "destination": "/club.html"
+    }
+  ]
+}

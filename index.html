@@ -1,0 +1,91 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/><title>TAPA NATION</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="assets/styles.css"/><link rel="icon" href="assets/logo.png"/><script defer src="assets/script.js"></script></head><body><header class="topbar">
+<a class="brand" href="index.html"><span class="brandText">TAPA <em>NATION</em></span></a>
+<button class="burger" aria-label="Abrir menú" aria-expanded="false"><span></span><span></span><span></span></button>
+<nav class="navlinks">
+  <a href="concepto.html">Concepto</a>
+  <a href="compite.html">Compite</a>
+  <a href="vota.html">Vota</a>
+  <a href="calendario.html">Calendario</a>
+  <a href="entradas.html">Entradas</a>
+    <a href="club.html">Club</a>
+</nav></header>
+<section class="hero"><div class="heroBg"></div><div class="heroNoise"></div>
+<div class="wrap heroInner reveal">
+  <h1 class="mega">La batalla final de las tapas</h1>
+  <p class="sub">Un viaje de sabores con los mejores restaurantes de España compitiendo por la mejor tapa.</p>
+  <div class="looper" aria-live="polite"><span class="looperDot">•</span><span id="looperText">17 comunidades</span></div>
+  <div class="ctaRow">
+    <a class="btn primary" href="compite.html">QUIERO COMPETIR</a>
+    <a class="btn" href="vota.html">QUIERO VOTAR</a>
+    <a class="btn" href="entradas.html">ENTRADAS</a>
+  </div>
+</div>
+  <div class="scrollCue" aria-hidden="true"><span class="scrollCueMouse"></span><span class="scrollCueArrow">⌄</span></div>
+</section>
+
+<!-- Tira en movimiento (roja) -->
+<div class="ticker tickerRed" aria-hidden="true">
+  <div class="tickerTrack">
+    <div class="tickerLine">TAPA NATION • TAPA NATION • TAPA NATION • TAPA NATION • TAPA NATION • TAPA NATION •</div>
+    <div class="tickerLine">TAPA NATION • TAPA NATION • TAPA NATION • TAPA NATION • TAPA NATION • TAPA NATION •</div>
+  </div>
+</div>
+
+<section class="section alt"><div class="wrap">
+  <h2 class="h2 reveal">¿Cómo funciona la competición?</h2>
+  <p class="lead muted reveal">Explicado paso a paso: restaurantes por región, el público decide y la gran final nacional.</p>
+  <div class="grid3 reveal">
+    <button class="card cardBtn" data-title="1. Restaurantes por región" data-body="En cada ciudad participan los mejores restaurantes de la región, que presentan su tapa estrella al público. Cada local compite representando su cocina, su identidad y su forma de entender la tapa."><span class="kicker">01</span><h3>Restaurantes por región</h3><p>En cada sede compiten 10 restaurantes con su tapa estrella.</p></button>
+    <button class="card cardBtn" data-title="2. El público decide" data-body="Los asistentes prueban las tapas y votan directamente desde su móvil. Se valoran sabor, presentación y originalidad. El público tiene la última palabra y decide qué tapas avanzan."><span class="kicker">02</span><h3>El público decide</h3><p>Prueba, vota desde tu móvil y decide quién avanza.</p></button>
+    <button class="card cardBtn" data-title="3. La final nacional" data-body="Las tapas mejor valoradas de cada ciudad pasan a la gran final, donde se enfrentan por un único título: Mejor Tapa de España."><span class="kicker">03</span><h3>La final nacional</h3><p>Las mejores tapas se enfrentan por el título final.</p></button>
+  </div>
+</div></section>
+
+<section class="section dark"><div class="wrap">
+  <h2 class="h2 reveal">Vívelo como público o entra a competir</h2>
+  <p class="lead muted reveal">Todo lo importante está a un clic: inscripción, votación, calendario y entradas.</p>
+  <div class="ctaRow reveal">
+    <a class="btn primary" href="compite.html">INSCRIBIR RESTAURANTE</a>
+    <a class="btn" href="calendario.html">CALENDARIO</a>
+    <a class="btn" href="entradas.html">ENTRADAS</a>
+  </div>
+</div></section>
+
+<div class="modal" id="infoModal" aria-hidden="true">
+  <div class="modalBackdrop" data-close></div>
+  <div class="modalPanel">
+    <div class="modalTop"><h3 id="imTitle">Detalle</h3><button class="iconBtn" data-close aria-label="Cerrar">✕</button></div>
+    <p id="imBody"></p>
+  </div>
+</div>
+<footer class="footer"><div class="wrap">© 2026 TAPA NATION <span style="margin:0 10px;opacity:.35">•</span> <a href="https://www.instagram.com/tapa.nation" target="_blank" aria-label="Instagram" style="margin-right:10px;text-decoration:none">📸</a><a href="https://www.tiktok.com/@tapanation" target="_blank" aria-label="TikTok" style="text-decoration:none">🎵</a></div></footer>
+<div class="stickers" aria-hidden="true">
+  <img class="sticker drag" src="assets/stickers/sticker-tapa-nation.svg" style="top:18%;left:6%;transform:rotate(-10deg)" alt="">
+  <img class="sticker drag" src="assets/stickers/sticker-mejor-tapa.svg" style="top:62%;left:72%;transform:rotate(8deg)" alt="">
+  <img class="sticker drag" src="assets/stickers/sticker-2026.svg" style="top:78%;left:18%;transform:rotate(-6deg)" alt="">
+</div>
+
+<div class="modal" id="tapeadorModal" aria-hidden="true">
+  <div class="modalBackdrop" data-close></div>
+  <div class="modalPanel">
+    <div class="modalTop"><h3>¿Eres un tapeador/a? 🍻</h3><button class="iconBtn" data-close aria-label="Cerrar">✕</button></div>
+    <p class="muted" style="margin:10px 0 16px">Tenemos una pregunta rápida antes de empezar: ¿vienes a <strong>competir</strong>, a <strong>votar</strong> o a <strong>comerte el evento</strong>? 😄</p>
+    <div class="ctaRow" style="justify-content:flex-start;gap:10px;flex-wrap:wrap">
+      <button class="btn primary" data-tapeador="yes">SOY TAPEADOR 🔥</button>
+      <button class="btn" data-tapeador="no">HOY SOLO MIRO 👀</button>
+    </div>
+  </div>
+</div>
+
+<div class="cookieBanner" id="cookieBanner" role="dialog" aria-live="polite">
+  <div class="cookieRow">
+    <div class="cookieText">Usamos cookies para mejorar tu experiencia. Puedes aceptar o rechazar. No instalamos cookies no esenciales sin tu elección.</div>
+    <div class="cookieActions">
+      <button class="btn cookie" data-cookie="reject">RECHAZAR</button>
+      <button class="btn primary cookie" data-cookie="accept">ACEPTAR</button>
+    </div>
+  </div>
+</div>
+
+</body></html>
